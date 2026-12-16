@@ -1,0 +1,42 @@
+[submodule "motion/LottieFiles/motion-design-skill"]
+	path = motion/LottieFiles/motion-design-skill
+	url = https://github.com/LottieFiles/motion-design-skill.git
+[submodule "motion/flohoeller/affectui"]
+	path = motion/flohoeller/affectui
+	url = https://github.com/flohoeller/affectui.git
+[submodule "motion/greensock/GSAP"]
+	path = motion/greensock/GSAP
+	url = https://github.com/greensock/GSAP.git
+[submodule "motion/motiondivision/motion"]
+	path = motion/motiondivision/motion
+	url = https://github.com/motiondivision/motion.git
+[submodule "motion/mrdoob/three.js"]
+	path = motion/mrdoob/three.js
+	url = https://github.com/mrdoob/three.js.git
+[submodule "motion/openai/codex"]
+	path = motion/openai/codex
+	url = https://github.com/openai/codex.git
+[submodule "motion/openai/openai-apps-sdk-examples"]
+	path = motion/openai/openai-apps-sdk-examples
+	url = https://github.com/openai/openai-apps-sdk-examples.git
+[submodule "motion/openai/openai-fm"]
+	path = motion/openai/openai-fm
+	url = https://github.com/openai/openai-fm.git
+[submodule "motion/openai/openai-sora-sample-app"]
+	path = motion/openai/openai-sora-sample-app
+	url = https://github.com/openai/openai-sora-sample-app.git
+[submodule "motion/openai/plugins"]
+	path = motion/openai/plugins
+	url = https://github.com/openai/plugins.git
+[submodule "motion/openai/shap-e"]
+	path = motion/openai/shap-e
+	url = https://github.com/openai/shap-e.git
+[submodule "motion/openai/skills"]
+	path = motion/openai/skills
+	url = https://github.com/openai/skills.git
+[submodule "motion/openai/whisper"]
+	path = motion/openai/whisper
+	url = https://github.com/openai/whisper.git
+[submodule "motion/remotion-dev/remotion"]
+	path = motion/remotion-dev/remotion
+	url = https://github.com/remotion-dev/remotion.git
