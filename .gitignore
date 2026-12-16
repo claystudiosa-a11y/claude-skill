@@ -2,3 +2,7 @@ dist/
 .DS_Store
 __pycache__/
 shots/
+
+# Local links made by motion/runtime/skills.sh
+/.agents/skills/*
+!/.agents/skills/*/
