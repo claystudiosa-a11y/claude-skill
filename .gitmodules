@@ -1,0 +1,57 @@
+[submodule "astra/motion/sources/codex"]
+	path = astra/motion/sources/codex
+	url = https://github.com/openai/codex.git
+[submodule "astra/motion/sources/hyperframes"]
+	path = astra/motion/sources/hyperframes
+	url = https://github.com/heygen-com/hyperframes.git
+[submodule "astra/motion/sources/remotion"]
+	path = astra/motion/sources/remotion
+	url = https://github.com/remotion-dev/remotion.git
+[submodule "astra/motion/sources/three.js"]
+	path = astra/motion/sources/three.js
+	url = https://github.com/mrdoob/three.js.git
+[submodule "astra/motion/sources/plugins"]
+	path = astra/motion/sources/plugins
+	url = https://github.com/openai/plugins.git
+[submodule "astra/motion/sources/OpenMontage"]
+	path = astra/motion/sources/OpenMontage
+	url = https://github.com/OpenMontageInc/OpenMontage.git
+[submodule "astra/motion/sources/video-shotcraft"]
+	path = astra/motion/sources/video-shotcraft
+	url = https://github.com/Vincentwei1021/video-shotcraft.git
+[submodule "astra/motion/sources/motion-skills"]
+	path = astra/motion/sources/motion-skills
+	url = https://github.com/iart-ai/motion-skills.git
+[submodule "astra/motion/sources/Skills"]
+	path = astra/motion/sources/Skills
+	url = https://github.com/MengTo/Skills.git
+[submodule "astra/motion/sources/blender-skills"]
+	path = astra/motion/sources/blender-skills
+	url = https://github.com/EL4CTEO/blender-skills.git
+[submodule "astra/motion/sources/spark"]
+	path = astra/motion/sources/spark
+	url = https://github.com/sparkjsdev/spark.git
+[submodule "astra/motion/sources/op-studio"]
+	path = astra/motion/sources/op-studio
+	url = https://github.com/ZSeven-W/op-studio.git
+[submodule "astra/motion/sources/explainer-video"]
+	path = astra/motion/sources/explainer-video
+	url = https://github.com/doorlessai/explainer-video.git
+[submodule "astra/motion/sources/Visualize"]
+	path = astra/motion/sources/Visualize
+	url = https://github.com/Aaryan1524/Visualize.git
+[submodule "astra/motion/sources/shader-skills"]
+	path = astra/motion/sources/shader-skills
+	url = https://github.com/gokayfem/shader-skills.git
+[submodule "astra/motion/sources/Threejs-Awesome-Graphics-Agent-Skills"]
+	path = astra/motion/sources/Threejs-Awesome-Graphics-Agent-Skills
+	url = https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills.git
+[submodule "astra/motion/sources/openfilm"]
+	path = astra/motion/sources/openfilm
+	url = https://github.com/openfilm/openfilm.git
+[submodule "astra/motion/sources/logo-design-skill"]
+	path = astra/motion/sources/logo-design-skill
+	url = https://github.com/kaankiziltug/logo-design-skill.git
+[submodule "astra/motion/sources/open-3d-skills"]
+	path = astra/motion/sources/open-3d-skills
+	url = https://github.com/Moh4696/open-3d-skills.git
