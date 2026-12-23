@@ -55,3 +55,45 @@
 [submodule "astra/motion/sources/open-3d-skills"]
 	path = astra/motion/sources/open-3d-skills
 	url = https://github.com/Moh4696/open-3d-skills.git
+[submodule "astra/motion/sources/affectui"]
+	path = astra/motion/sources/affectui
+	url = https://github.com/flohoeller/affectui.git
+[submodule "astra/motion/sources/anime"]
+	path = astra/motion/sources/anime
+	url = https://github.com/juliangarnier/anime.git
+[submodule "astra/motion/sources/blender"]
+	path = astra/motion/sources/blender
+	url = https://github.com/blender/blender.git
+[submodule "astra/motion/sources/lottie-web"]
+	path = astra/motion/sources/lottie-web
+	url = https://github.com/airbnb/lottie-web.git
+[submodule "astra/motion/sources/konva"]
+	path = astra/motion/sources/konva
+	url = https://github.com/konvajs/konva.git
+[submodule "astra/motion/sources/motion"]
+	path = astra/motion/sources/motion
+	url = https://github.com/motiondivision/motion.git
+[submodule "astra/motion/sources/lume"]
+	path = astra/motion/sources/lume
+	url = https://github.com/lume/lume.git
+[submodule "astra/motion/sources/manim"]
+	path = astra/motion/sources/manim
+	url = https://github.com/ManimCommunity/manim.git
+[submodule "astra/motion/sources/gifenc"]
+	path = astra/motion/sources/gifenc
+	url = https://github.com/mattdesl/gifenc.git
+[submodule "astra/motion/sources/remotion-skills"]
+	path = astra/motion/sources/remotion-skills
+	url = https://github.com/remotion-dev/skills.git
+[submodule "astra/motion/sources/ola"]
+	path = astra/motion/sources/ola
+	url = https://github.com/franciscop/ola.git
+[submodule "astra/motion/sources/two.js"]
+	path = astra/motion/sources/two.js
+	url = https://github.com/jonobr1/two.js.git
+[submodule "astra/motion/sources/motion-canvas"]
+	path = astra/motion/sources/motion-canvas
+	url = https://github.com/motion-canvas/motion-canvas.git
+[submodule "astra/motion/sources/shifty"]
+	path = astra/motion/sources/shifty
+	url = https://github.com/jeremyckahn/shifty.git

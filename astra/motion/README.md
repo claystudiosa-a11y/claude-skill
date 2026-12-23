@@ -1,6 +1,6 @@
 # مكتبة كلاي لتحريك الهوية
 
-تضم القائمة 20 أداة مرتبطة بـ19 مستودعاً عبر Git submodules. يشترك المدخلان 5 و6 في مستودع OpenAI للإضافات. رابط OpenPencil يحوّل إلى OP Studio. طابقنا الروابط المختصرة مع أسماء أصحاب المشاريع والمشاريع على GitHub.
+تضم القائمة 34 أداة مرتبطة بـ33 مستودعاً عبر Git submodules. يشترك المدخلان 5 و6 في مستودع OpenAI للإضافات. رابط OpenPencil يحوّل إلى OP Studio. طابقنا الروابط المختصرة مع أسماء أصحاب المشاريع والمشاريع على GitHub.
 
 ## اختيار الأداة
 
@@ -28,6 +28,27 @@
 | 18 | [OpenFilm](https://github.com/openfilm/openfilm/tree/1bc0cc52724bc2e6a86d772da140d0a714dff710) | تخطيط الأفلام وتحرير اللقطات | `openfilm` |
 | 19 | [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill/tree/9e92d677c1c4b971c13f492d62d81a3de7d27442) | تصميم الشعارات | `logo-design-skill` |
 | 20 | [Open 3D Skills](https://github.com/Moh4696/open-3d-skills/tree/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e) | تجارب الويب ثلاثية الأبعاد | `open-3d-skills` |
+
+## الدفعة الثانية: مكتبات الحركة والتحريك
+
+| رقم | المصدر المثبّت | الاستخدام | المسار داخل sources |
+|---|---|---|---|
+| 21 | [flohoeller/affectui](https://github.com/flohoeller/affectui/tree/7d3bca64e246ab1127ce4df414dcc8b0d1b179cd) | تحريك عناصر واجهات المستخدم ومكونات React | `affectui` |
+| 22 | [juliangarnier/anime](https://github.com/juliangarnier/anime/tree/271ec6787976305647d63cb4d406a8b3ca4fe447) | تحريك الشعارات وSVG والتوقيت المتسلسل | `anime` |
+| 23 | [blender/blender](https://github.com/blender/blender/tree/fd544825489ae00bc60451a5adcd85de71648eef) | نمذجة المنتجات والموك أب والإضاءة وتحريك ثلاثي الأبعاد | `blender` |
+| 24 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web/tree/bede03d25d232826e0c9dca1733d542d8a7754fb) | تشغيل رسوم Lottie المتجهة على الويب | `lottie-web` |
+| 25 | [konvajs/konva](https://github.com/konvajs/konva/tree/3f6f51f7c3b1a99d0ddfabafe3a9d61b99bce9ce) | مشاهد Canvas ثنائية الأبعاد وتفاعل العناصر | `konva` |
+| 26 | [motiondivision/motion](https://github.com/motiondivision/motion/tree/95c12c662dafdc03a923567d930a132b33e585f4) | انتقالات الواجهات والتفاعل والحركة الفيزيائية | `motion` |
+| 27 | [lume/lume](https://github.com/lume/lume/tree/6336e365f1c02af6316017bcd6d7f79bd2efe13b) | مشاهد ويب ثلاثية الأبعاد باستخدام HTML | `lume` |
+| 28 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim/tree/a3176232eb267ff6990bde7856f607641720a00d) | رسوم توضيحية وهندسية بالفيديو | `manim` |
+| 29 | [mattdesl/gifenc](https://github.com/mattdesl/gifenc/tree/27db5b982dba701ca440b55ea36fad3999040973) | تصدير حلقات GIF برمجياً | `gifenc` |
+| 30 | [remotion-dev/skills](https://github.com/remotion-dev/skills/tree/2d814248b8204fd4ee081ec67a8d334f020a3b88) | إرشادات الوكلاء لإنشاء الفيديو باستخدام Remotion | `remotion-skills` |
+| 31 | [franciscop/ola](https://github.com/franciscop/ola/tree/b269059c570405421acfcc55c84b3347cbeb0674) | استيفاء القيم وتنعيم الحركة | `ola` |
+| 32 | [jonobr1/two.js](https://github.com/jonobr1/two.js/tree/05c9c624ddc3c93efacb0cf8dce19c558945d4e9) | تحريك الرسوم المتجهة ثنائية الأبعاد | `two.js` |
+| 33 | [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas/tree/7b91435c301d530351dcf5ebb91dd139c002e405) | تكوين المشاهد والرسوم المتحركة برمجياً | `motion-canvas` |
+| 34 | [jeremyckahn/shifty](https://github.com/jeremyckahn/shifty/tree/cfef1157a8f9278e7ca4d4e5723c53faad8ed31e) | التحكم في الانتقالات ومنحنيات التوقيت | `shifty` |
+
+لتحريك الهويات: اختر Anime.js أو Motion أو Two.js لحركة الشعار، Blender للموك أب ثلاثي الأبعاد، وRemotion مع Remotion Skills أو Motion Canvas لإنتاج المشاهد. راجع الترخيص ومتطلبات التشغيل لكل مصدر، واختبر اللقطة النهائية وتطابق الهوية قبل التسليم. لا يعني الربط تثبيت الأدوات أو تشغيلها.
 
 ## الاستخدام
 
