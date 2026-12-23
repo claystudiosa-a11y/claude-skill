@@ -55,3 +55,15 @@
 [submodule "astra/motion/sources/open-3d-skills"]
 	path = astra/motion/sources/open-3d-skills
 	url = https://github.com/Moh4696/open-3d-skills.git
+[submodule "astra/marketing/sources/google-maps-scraper-kit"]
+	path = astra/marketing/sources/google-maps-scraper-kit
+	url = https://github.com/Mahanaicoach/google-maps-scraper-kit.git
+[submodule "astra/marketing/sources/agency-agents"]
+	path = astra/marketing/sources/agency-agents
+	url = https://github.com/msitarzewski/agency-agents.git
+[submodule "astra/marketing/sources/linkedin-skills"]
+	path = astra/marketing/sources/linkedin-skills
+	url = https://github.com/sergebulaev/linkedin-skills.git
+[submodule "astra/marketing/sources/open-seo"]
+	path = astra/marketing/sources/open-seo
+	url = https://github.com/every-app/open-seo.git

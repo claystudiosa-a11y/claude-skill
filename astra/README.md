@@ -2,6 +2,8 @@
 
 [مكتبة تحريك الهوية ومصادرها العشرين](motion/README.md)
 
+[أدوات التسويق وتطوير الأعمال](marketing/README.md)
+
 اطلب من ChatGPT مع اتصال GitHub «اقرأ astra/README.md من claystudiosa-a11y/claude-skill وطبّق قالب الموشن على موجزي». داخل Codex عند فتح المستودع استخدم `$clay-astra` ثم اكتب المهمة.
 
 ## المصدر ودرجة الثقة
